@@ -1,0 +1,31 @@
+timestamp,url,ok,status_code,response_time_ms,error
+2026-01-29T09:28:33Z,https://google.com,True,200,996,
+2026-01-29T09:46:54Z,https://google.com,True,200,897,
+2026-01-29T09:46:55Z,https://github.com,True,200,287,
+2026-01-29T09:46:56Z,https://kth.se,True,200,1452,
+2026-01-29T10:14:27Z,https://google.com,True,200,886,
+2026-01-29T10:14:27Z,https://github.com,True,200,297,
+2026-01-29T10:14:28Z,https://kth.se,True,200,1514,
+2026-01-29T10:14:38Z,https://google.com,True,200,888,
+2026-01-29T10:14:38Z,https://github.com,True,200,281,
+2026-01-29T11:15:48Z,https://google.com,True,200,875,
+2026-01-29T11:15:49Z,https://github.com,True,200,285,
+2026-01-29T11:15:50Z,https://kth.se,True,200,1521,
+2026-01-29T11:33:41Z,https://google.com,True,200,933,
+2026-01-29T11:33:41Z,https://github.com,True,200,282,
+2026-01-29T11:33:43Z,https://kth.se,True,200,1536,
+2026-01-29T11:33:44Z,https://notarealsite-xyz-12345.com,False,,2,"connection: HTTPSConnectionPool(host='notarealsite-xyz-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000001CC7B043D90>: Failed to resolve 'notarealsite-xyz-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2026-01-29T11:40:17Z,https://google.com,True,200,922,
+2026-01-29T11:40:17Z,https://github.com,True,200,311,
+2026-01-29T11:40:18Z,https://kth.se,True,200,1255,
+2026-01-29T11:40:20Z,https://notarealsite-xyz-12345.com,False,,1,"connection: HTTPSConnectionPool(host='notarealsite-xyz-12345.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x0000022801EF3D90>: Failed to resolve 'notarealsite-xyz-12345.com' ([Errno 11001] getaddrinfo failed)""))"
+2026-01-29T11:56:46Z,https://google.com,True,200,872,
+2026-01-29T11:56:46Z,https://github.com,True,200,298,
+2026-01-29T11:56:48Z,https://stackoverflow.com,True,200,1013,
+2026-01-29T11:56:48Z,https://www.wikipedia.org,False,403,295,http_error_403
+2026-01-29T11:56:49Z,https://www.python.org,True,200,697,
+2026-01-29T11:56:50Z,https://kth.se,True,200,1656,
+2026-01-29T11:56:52Z,https://notarealsite-xyz-12345.com        # DNS failure,False,,1,"connection: HTTPSConnectionPool(host='notarealsite-xyz-12345.com%20%20%20%20%20%20%20%20', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000002A487723B10>: Failed to resolve 'notarealsite-xyz-12345.com%20%20%20%20%20%20%20%20' ([Errno 11001] getaddrinfo failed)""))"
+2026-01-29T11:56:53Z,https://thiswebsitedoesnotexist.abc       # Invalid TLD,False,,1,"connection: HTTPSConnectionPool(host='thiswebsitedoesnotexist.abc%20%20%20%20%20%20%20', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""<urllib3.connection.HTTPSConnection object at 0x000002A4878547D0>: Failed to resolve 'thiswebsitedoesnotexist.abc%20%20%20%20%20%20%20' ([Errno 11001] getaddrinfo failed)""))"
+2026-01-29T11:56:55Z,https://localhost:9999                   # Connection refused (unless you run a server),False,,0,request_error: Failed to parse: https://localhost:9999                   # Connection refused (unless you run a server)
+2026-01-29T11:56:56Z,https://example.com:81                   # Port closed / timeout,False,,0,request_error: Failed to parse: https://example.com:81                   # Port closed / timeout

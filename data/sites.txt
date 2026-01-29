@@ -1,0 +1,10 @@
+https://google.com
+https://github.com
+https://stackoverflow.com
+https://www.wikipedia.org
+https://www.python.org
+https://kth.se
+https://notarealsite-xyz-12345.com        # DNS failure
+https://thiswebsitedoesnotexist.abc       # Invalid TLD
+https://localhost:9999                   # Connection refused (unless you run a server)
+https://example.com:81                   # Port closed / timeout
